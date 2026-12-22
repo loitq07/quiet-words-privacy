@@ -8,7 +8,7 @@ title: Quiet Words Privacy Policy
 
 **Developer:** Quiet Words / Lousify Tech
 
-**Contact:** loi@keylauncher.app
+**Contact:** loi@lousifytech.com
 
 Quiet Words is an app for reading quotes, saving personal words and
 reflections, and displaying quotes in home-screen widgets on Android,
@@ -77,7 +77,7 @@ Local app data remains on your device until you delete it in the app, clear
 app data, or uninstall the app. Exported backups remain wherever you chose
 to save or share them. GitHub, Google, Readwise, Apple and the hosting
 providers above retain service data according to their own policies.
-Contact us at loi@keylauncher.app if you have a privacy question or a data
+Contact us at loi@lousifytech.com if you have a privacy question or a data
 request; include only the information needed to investigate your request.
 
 We use HTTPS for the app's connections to the services above, except for a
@@ -93,7 +93,7 @@ or practices change; the effective date above will be revised.
 
 **Nhà phát triển:** Quiet Words / Lousify Tech
 
-**Liên hệ:** loi@keylauncher.app
+**Liên hệ:** loi@lousifytech.com
 
 Quiet Words là ứng dụng đọc trích dẫn, lưu câu chữ và suy ngẫm cá nhân, và
 hiển thị trích dẫn qua widget trên Android, iPhone và iPad. Chính sách này
@@ -164,7 +164,7 @@ dữ liệu ứng dụng hoặc gỡ ứng dụng. Bản sao lưu đã xuất đ
 chọn lưu hoặc chia sẻ. GitHub, Google, Readwise, Apple và các nhà cung cấp
 lưu trữ nêu trên giữ dữ liệu dịch vụ theo chính sách riêng của họ. Gửi câu
 hỏi về quyền riêng tư hoặc yêu cầu liên quan dữ liệu tới
-loi@keylauncher.app; chỉ cung cấp thông tin cần thiết để xử lý yêu cầu.
+loi@lousifytech.com; chỉ cung cấp thông tin cần thiết để xử lý yêu cầu.
 
 Ứng dụng dùng HTTPS để kết nối với các dịch vụ nêu trên, ngoại trừ địa chỉ
 thiết bị hoặc máy chủ CrossPoint do bạn tự nhập, có thể dùng HTTP trong
